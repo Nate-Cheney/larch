@@ -1,0 +1,5 @@
+# Placeholder - overwritten by hypr-profile.sh at install time and on
+# every re-run. On hybrid (Optimus) machines it holds the generated
+# AQ_DRM_DEVICES line listing every DRM card, iGPU first; on everything
+# else it stays empty. Machine state never returns to the repo.
+

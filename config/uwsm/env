@@ -1,0 +1,10 @@
+export PATH="$HOME/.local/bin:$PATH"
+source ~/.config/uwsm/env-hyprland
+source ~/.config/uwsm/gtk
+source ~/.config/uwsm/qt
+
+# -- NVIDIA profile only --
+# The file is deployed by configure-hyprland.sh (install time) when the
+# GPU profile is nvidia or nvidia-hybrid, so its presence is the switch:
+# nothing to comment in or out per machine.
+[[ -f ~/.config/uwsm/nvidia ]] && source ~/.config/uwsm/nvidia
