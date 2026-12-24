@@ -4,7 +4,7 @@ Larch (+ my [dotfiles][]) is my Arch Linux setup.
 
 ## Goals
 
-Similar to the wood of the [larch tree], which is known for being tough and relatively durable, I want a lean[^1] and
+Similar to the wood of the [larch tree][], which is known for being tough and relatively durable, I want a lean[^1] and
 reproducible system that just works \[for me].
 
 I also want to learn. Learning Linux provides personal growth in an area adjacent to my career. While it may not
